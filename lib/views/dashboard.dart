@@ -362,7 +362,7 @@ class _DashboardPageState extends State<DashboardPage> {
         // Filtrer les emprunts en retard
         final empruntsRetard = snapshot.data!.docs.where((doc) {
           final data = doc.data() as Map<String, dynamic>;
-          if (data.containsKey('dateRetourPrevu')) {  // 👈 CORRECTION: dateRetourPrevu
+          if (data.containsKey('dateRetourPrevu')) {  // CORRECTION: dateRetourPrevu
             final dateRetour = (data['dateRetourPrevu'] as Timestamp).toDate();
             return dateRetour.isBefore(maintenant);
           }
@@ -530,7 +530,7 @@ class _DashboardPageState extends State<DashboardPage> {
                   onPressed: () => _naviguerVersHistorique(filtre: 'actifs'),
                   child: const Text(
                     "Voir tous les emprunts actifs",
-                    style: TextStyle(color: Color(0xFF003366)),
+                    style: TextStyle(color: Color(0xFF06325D)),
                   ),
                 ),
               ),
